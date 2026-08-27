@@ -18,7 +18,7 @@ export async function register({ name, email, password }) {
 
   return { user, token: signToken(user) };
 }
-
+const a
 export async function login({ email, password }) {
   const db = getDb();
 
